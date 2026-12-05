@@ -48,7 +48,7 @@ Game & mod developer from French Polynesia 🌺 I like taking things apart to un
 
 ## 🤖 AI transparency
 
-I disclose AI use on every project: which tools, how much of the work they did (level 0 to 5) and how I checked it. See my [AI transparency charter](AI-CHARTER.md) ([version française](AI-CHARTER.fr.md)).
+I disclose AI use on every project: which tools, how much of the work they did (level 0 to 5) and how I checked it. See my [AI transparency charter](AI-CHARTER.md).
 
 ---
 
